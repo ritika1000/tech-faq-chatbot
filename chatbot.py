@@ -21,7 +21,7 @@ class Chatbot:
     FAREWELLS  = {"bye", "exit", "quit", "goodbye", "later"}
 
     GREETING_RESPONSE = (
-        "Hello! 👋 I'm the Tech Chatbot powered by Groq + Llama 3.\n"
+        "Hello! 👋 I'm the Tech Chatbot powered by Groq + Llama 3.1 8B Instant.\n"
         "Ask me anything about Python, programming, tools, frameworks, or the latest in tech!\n"
         "Type 'bye' to exit."
     )
@@ -73,7 +73,7 @@ class Chatbot:
         else:
             # Preprocess for internal logging (raw input is sent to the LLM)
             _ = self.preprocessor.process(user_input)
-            print("Bot: Searching the web for real-time info... ⏳")
+            print("Generating real-time AI response... ⏳")
             response = self.engine.answer(user_input)
 
         self._log("bot", response)

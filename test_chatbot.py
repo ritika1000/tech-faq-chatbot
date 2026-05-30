@@ -46,12 +46,12 @@ class TestPreprocessor:
 class TestChatbot:
 
     def setup_method(self):
-        """Patch AIEngine so tests don't call the real Gemini API."""
+        """Patch AIEngine so tests don't call the real Groq API."""
         self.bot = Chatbot.__new__(Chatbot)
         self.bot.preprocessor = Preprocessor()
         self.bot.history = []
         self.mock_engine = MagicMock()
-        self.mock_engine.answer.return_value = "Mocked Gemini response."
+        self.mock_engine.answer.return_value = "Mocked Groq response."
         self.bot.engine = self.mock_engine
 
     def test_greeting_response(self):

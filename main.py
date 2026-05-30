@@ -2,8 +2,8 @@
 main.py - Entry point for the Tech Chatbot.
 
 Setup:
-    1. Get your FREE Gemini API key at https://aistudio.google.com/apikey
-    2. export GEMINI_API_KEY=your_key_here
+    1. Get your FREE Groq API key at https://console.groq.com
+    2. set GROQ_API_KEY=your_key_here
     3. python main.py
 """
 
@@ -12,9 +12,9 @@ from chatbot import Chatbot
 
 def main():
     print("=" * 55)
-    print("   Tech Chatbot — Groq AI + Llama 3 (FREE)")
+    print("   Tech Chatbot — Groq AI + Llama 3.1 8B Instant (FREE)")
     print("=" * 55)
-    print("Real-time answers powered by Groq (Llama 3)\n")
+    print("Groq-powered real-time AI responses using Llama 3.1 8B Instant\n")
 
     try:
         bot = Chatbot()

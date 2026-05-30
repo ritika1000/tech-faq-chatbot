@@ -1,7 +1,7 @@
 """
 ai_engine.py - Real-time answers using Groq API (100% FREE, no billing needed).
 
-Groq runs Llama 3 at extremely high speed with a generous free tier.
+Groq runs Llama 3.1 8B Instant at extremely high speed with a generous free tier.
 
 Free tier limits:
     - 30 requests per minute
@@ -15,7 +15,7 @@ from groq import Groq
 
 class AIEngine:
     """
-    Wraps the Groq API to answer tech questions using Llama 3.
+    Wraps the Groq API to answer tech questions using Llama 3.1 8B Instant.
 
     Groq is free, fast, and requires no billing or credit card.
     """
@@ -41,7 +41,7 @@ class AIEngine:
 
     def answer(self, question: str) -> str:
         """
-        Send a question to Groq (Llama 3) and return the answer.
+        Send a question to Groq (Llama 3.1 8B Instant) and return the answer.
 
         Args:
             question: The user's tech question.
