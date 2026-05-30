@@ -1,12 +1,12 @@
 # Tech Chatbot 🤖
 
-A Python-based chatbot that answers technology questions in **real time** using the **Google Gemini API** (free tier) with **Google Search grounding** — so every answer is pulled from live web results, not just training data.
+A Python-based chatbot that answers technology questions in **real time** using the **Groq API** (free tier) with **Google Search grounding** — so every answer is pulled from live web results, not just training data.
 
 ---
 
 ## Features
 
-- **100% Free** — uses Gemini 2.0 Flash free tier (1,500 requests/day)
+- **100% Free** — uses Groq + Llama 3 free tier with fast real-time responses
 - **Real-time answers** — Google Search grounding fetches live web data
 - **Any tech question** — Python, frameworks, tools, programming concepts, latest tech news
 - **NLP preprocessing** — NLTK pipeline for input cleaning and tokenization
@@ -98,7 +98,7 @@ Preprocessor (NLTK)       ← clean, tokenize, remove stopwords, stem
 Chatbot                   ← greeting/farewell detection, history logging
     │
     ▼
-AIEngine                  ← Gemini 2.0 Flash + Google Search grounding
+AIEngine                  ← Llama 3.1 8B Instant + Groq-powered real-time AI responses
     │
     ▼
 Real-time Answer
@@ -106,7 +106,7 @@ Real-time Answer
 
 ---
 
-## Free Tier Limits (Gemini API)
+## Free Tier Limits (Groq API)
 
 | Limit              | Value              |
 |-------------------|--------------------|
@@ -122,8 +122,8 @@ Real-time Answer
 | Component       | Technology                      |
 |----------------|---------------------------------|
 | Language        | Python 3.10+                    |
-| AI / LLM        | Google Gemini 2.0 Flash (Free)  |
-| Web Search      | Google Search Grounding         |
+| AI / LLM        | Llama 3.1 8B Instant (Free)  |
+| Web Search      | Groq-powered real-time AI responses |         |
 | NLP             | NLTK                            |
 | Architecture    | OOP (3 core classes)            |
 | Testing         | pytest + unittest.mock          |
